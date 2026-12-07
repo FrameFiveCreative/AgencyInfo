@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f0e9">
+    <meta name="description" content="Frame Five Creative is a five-person student advertising agency at Montclair State University. Five students. A different frame.">
+    <title>Frame Five Creative — Five students. A different frame.</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Frame Five Creative home">
+        <span class="frame-mark" aria-hidden="true">F5</span>
+        <span>Frame Five<br>Creative</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="home-hero page-gutter" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Student agency · Montclair, NJ</p>
+          <h1 id="home-title">Frame Five<br><span>Creative</span></h1>
+          <p class="hero-tagline">Five students. <em>A different frame.</em></p>
+          <p class="hero-description">We bring research, creative, and media planning together to build advertising campaigns that make people look twice.</p>
+          <div class="hero-links">
+            <a class="button button-dark" href="pbs-campaign.html">Explore the PBS campaign <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Meet the team <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <a class="hero-artwork crop-frame" href="pbs-campaign.html" aria-label="Explore the PBS. Not What You Think. campaign">
+          <img src="assets/pbs/sea-turtle.jpg" alt="A sea turtle gliding through clear blue water">
+          <span class="hero-artwork-index">Featured project / 01</span>
+          <span class="hero-artwork-title">PBS.<br>Not What<br>You Think<span class="blue-period">.</span></span>
+          <span class="hero-artwork-cta">Explore the campaign <span aria-hidden="true">↗</span></span>
+        </a>
+      </section>
+
+      <section class="intro-strip page-gutter" aria-label="Agency introduction">
+        <span class="section-index">01 / Our point of view</span>
+        <p>Good work starts with a better question.<br><span>Then we find the frame that makes it matter.</span></p>
+      </section>
+
+      <section class="about-section page-gutter section-space" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A small team, five ways of seeing</p>
+            <h2 id="about-title">Meet Frame Five<span class="blue-period">.</span></h2>
+          </div>
+          <p class="section-deck">We’re a student advertising agency at Montclair State University—bringing different disciplines to one shared table.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-member">
+            <span class="team-number">01</span>
+            <h3>Andrea Cerna</h3>
+            <p>Account executive, research, and strategy</p>
+          </article>
+          <article class="team-member">
+            <span class="team-number">02</span>
+            <h3>Jamil Khater</h3>
+            <p>Research and strategy</p>
+          </article>
+          <article class="team-member">
+            <span class="team-number">03</span>
+            <h3>Wassim Boutemine</h3>
+            <p>Creative and copywriting</p>
+          </article>
+          <article class="team-member">
+            <span class="team-number">04</span>
+            <h3>Denise Hijuitl-Bravo</h3>
+            <p>Art direction, design, and ad production</p>
+          </article>
+          <article class="team-member">
+            <span class="team-number">05</span>
+            <h3>Filippo Cogolo</h3>
+            <p>Media planning, buying, and budgeting</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="work-section page-gutter section-space" id="work" aria-labelledby="work-title">
+        <div class="section-heading work-heading">
+          <div>
+            <p class="eyebrow">One brief. A new point of view.</p>
+            <h2 id="work-title">Selected work<span class="blue-period">.</span></h2>
+          </div>
+          <span class="section-index">01 project</span>
+        </div>
+        <a class="work-feature" href="pbs-campaign.html">
+          <div class="work-feature-image crop-frame">
+            <img src="assets/pbs/campaign-storyboard.png" alt="Campaign storyboard for Take a Break with PBS, moving from a noisy feed to a sea turtle and a simple invitation to watch">
+          </div>
+          <div class="work-feature-copy">
+            <span class="work-project-type">Brand campaign · Student proposal</span>
+            <h3>PBS.<br>Not What<br>You Think<span class="blue-period">.</span></h3>
+            <span class="work-feature-link">View the case study <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </section>
+
+      <section class="contact-section page-gutter" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Have a good question for us?</p>
+        <h2 id="contact-title">Get in touch with<br>Frame Five<span class="blue-period">.</span></h2>
+        <p class="contact-email" id="team-email">Set <code>TEAM_EMAIL</code> in <code>script.js</code> to add the agency email.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer page-gutter">
+      <a class="footer-wordmark" href="index.html">Frame Five Creative<span class="blue-period">.</span></a>
+      <span>Five students. A different frame.</span>
+      <a href="#main">Back to top ↑</a>
+      <span class="footer-location">Montclair State University · New Jersey</span>
+    </footer>
+  </body>
+</html>
